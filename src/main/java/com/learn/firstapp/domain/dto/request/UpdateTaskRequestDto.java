@@ -22,7 +22,8 @@ public record UpdateTaskRequestDto(
         LocalDate dueDate,
         @NotNull(message = ERROR_MESSAGE_TASK_PRIORITY)
         TaskPriority priority,
-        @NotNull(message = ERROR_MESSAGE_STATUS_PRIORITY) TaskStatus status
+        @NotNull(message = ERROR_MESSAGE_STATUS_PRIORITY)
+        TaskStatus status
 ) {
     private static final String ERROR_MESSAGE_TITLE_LENGTH =
             "Title must be between 3 and 255 characters";
